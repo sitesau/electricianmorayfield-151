@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1128,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-151",
+  "project": "electrical-services-morayfield-planning-guide-44fb5ccbbbb4d779b",
+  "parent_t1_ref": "electricianmorayfield-005",
+  "node_role": "buffer",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield planning guide",
+  "intended_url": "https://sites-e470-2.web.app/electrical-services-morayfield-planning-guide-44fb5ccbbbb4d779b/",
+  "tier": "T2",
+  "writeback_nonce": "70336a3938f8eef4",
+  "links": [
+    {
+      "target_url": "https://electrical-services-morayfield-electricianmorayfield-005-c6dd55.gitlab.io/",
+      "anchor": "Electrical Services Morayfield: A Practical Enquiry Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
